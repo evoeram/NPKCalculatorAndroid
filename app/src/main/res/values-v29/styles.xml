@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Этап 5.3: на Android 10+ тема следует системной (день/ночь) -->
+    <style name="AppTheme" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorPrimary">#FF2E7D32</item>
+        <item name="android:colorPrimaryDark">#FF1B5E20</item>
+        <item name="android:colorAccent">#FF2E7D32</item>
+    </style>
+</resources>

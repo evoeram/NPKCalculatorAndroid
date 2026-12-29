@@ -1,0 +1,12 @@
+# Build output
+build/
+
+# Signing key — keep local only
+npk.keystore
+
+# APK signature sidecar files (regenerated at sign time)
+*.idsig
+
+# OS junk
+Thumbs.db
+.DS_Store

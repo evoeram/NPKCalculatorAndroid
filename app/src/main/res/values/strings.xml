@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NPK Калькулятор</string>
+    <string name="tab_elements">Элементы</string>
+    <string name="tab_ferts">Удобрения</string>
+    <string name="tab_calc">Калькулятор</string>
+    <string name="add">Добавить</string>
+    <string name="edit">Изменить</string>
+    <string name="delete">Удалить</string>
+    <string name="kof_title">Коэффициенты</string>
+    <string name="composition">Состав</string>
+    <string name="calc">Расчитать</string>
+    <string name="save">Сохранить</string>
+    <string name="load">Загрузить</string>
+    <string name="vega">Вега</string>
+    <string name="cvet">Цветение</string>
+    <string name="ok">ОК</string>
+    <string name="cancel">Отмена</string>
+</resources>

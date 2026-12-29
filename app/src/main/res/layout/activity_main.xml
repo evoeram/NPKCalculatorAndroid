@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- ===== РАСЧЁТ ===== -->
+        <ScrollView
+            android:id="@+id/pageCalc"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="?android:attr/textColorSecondary"
+                    android:text="ПРОГРАММА ПИТАНИЯ" />
+
+                <Spinner
+                    android:id="@+id/spinCulture"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="4dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/tglVega"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:textSize="15sp"
+                        android:textOn="@string/vega"
+                        android:textOff="@string/vega" />
+
+                    <ToggleButton
+                        android:id="@+id/tglCvet"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:textSize="15sp"
+                        android:textOn="@string/cvet"
+                        android:textOff="@string/cvet" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="15sp"
+                        android:text="Вода:" />
+
+                    <Spinner
+                        android:id="@+id/spinWater"
+                        android:layout_width="0dp"
+                        android:layout_height="44dp"
+                        android:layout_weight="1" />
+
+                    <ToggleButton
+                        android:id="@+id/tglWater"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:minWidth="0dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:textSize="13sp"
+                        android:textOn="учёт"
+                        android:textOff="учёт" />
+
+                    <Button
+                        android:id="@+id/btnWaterEdit"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:minWidth="0dp"
+                        android:contentDescription="Изменить воду"
+                        android:textSize="18sp"
+                        android:text="✎" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="4dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="15sp"
+                        android:text="Кокос:" />
+
+                    <ToggleButton
+                        android:id="@+id/tglCoco"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:minWidth="0dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:textSize="13sp"
+                        android:textOn="буфер"
+                        android:textOff="буфер" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textSize="12sp"
+                        android:textColor="?android:attr/textColorSecondary"
+                        android:text="удерживает Ca/Mg (долгий тап — настройка)" />
+
+                    <EditText
+                        android:id="@+id/edVolume"
+                        android:layout_width="110dp"
+                        android:layout_height="wrap_content"
+                        android:inputType="numberDecimal"
+                        android:textSize="16sp"
+                        android:hint="Объём, л" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="?android:attr/textColorSecondary"
+                    android:text="РАСТВОР" />
+
+                <ListView
+                    android:id="@+id/listSolution"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/btnAddFert"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:textSize="15sp"
+                    android:text="+ Добавить удобрение" />
+
+                <Button
+                    android:id="@+id/btnCalc"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_primary"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:text="@string/calc" />
+
+                <TextView
+                    android:id="@+id/lblTotal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:text="Концентрация элементов: мг/л" />
+
+                <ListView
+                    android:id="@+id/listResult"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/btnCalcMore"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="8dp"
+                    android:textSize="15sp"
+                    android:text="Ещё действия…" />
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- ===== ПОДБОР ===== -->
+        <LinearLayout
+            android:id="@+id/pageSolver"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:text="Цели — из программы питания (культура и фаза на вкладке «Расчёт»). Отметьте элементы, поправьте нормы и нажмите «Подобрать»." />
+
+            <ListView
+                android:id="@+id/listSolverTargets"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_marginTop="8dp" />
+
+            <Button
+                android:id="@+id/btnSolve"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_primary"
+                android:textColor="#FFFFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:text="ПОДОБРАТЬ" />
+
+            <TextView
+                android:id="@+id/lblSolverStat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:text="" />
+
+            <ListView
+                android:id="@+id/listSolverResult"
+                android:layout_width="match_parent"
+                android:layout_height="220dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+
+                <Button
+                    android:id="@+id/btnSolveToCalc"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:textSize="14sp"
+                    android:text="→ В расчёт" />
+
+                <Button
+                    android:id="@+id/btnRestrict"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:textSize="14sp"
+                    android:text="Ограничения" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ===== БАЗА УДОБРЕНИЙ ===== -->
+        <FrameLayout
+            android:id="@+id/pageFerts"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <EditText
+                    android:id="@+id/edSearchFert"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_margin="12dp"
+                    android:hint="Поиск по названию…"
+                    android:imeOptions="actionSearch"
+                    android:maxLines="1"
+                    android:inputType="text"
+                    android:textSize="16sp" />
+
+                <ListView
+                    android:id="@+id/listFerts"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnFertAdd"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_gravity="bottom|end"
+                android:layout_margin="16dp"
+                android:background="@drawable/bg_fab"
+                android:textColor="#FFFFFFFF"
+                android:textSize="30sp"
+                android:text="+" />
+        </FrameLayout>
+
+        <!-- ===== ЕЩЁ ===== -->
+        <LinearLayout
+            android:id="@+id/pageMore"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <ListView
+                android:id="@+id/listMore"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </LinearLayout>
+
+        <!-- ===== ПРОГРАММА ПИТАНИЯ (элементы) ===== -->
+        <LinearLayout
+            android:id="@+id/pageElements"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:text="Программа питания" />
+
+                <Button
+                    android:id="@+id/btnElKof"
+                    android:layout_width="48dp"
+                    android:layout_height="44dp"
+                    android:minWidth="0dp"
+                    android:contentDescription="Коэффициенты оксидов"
+                    android:textSize="16sp"
+                    android:text="K" />
+            </LinearLayout>
+
+            <Spinner
+                android:id="@+id/spinCulture2"
+                android:layout_width="match_parent"
+                android:layout_height="48dp" />
+
+            <ListView
+                android:id="@+id/listElements"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_marginTop="4dp" />
+
+            <Button
+                android:id="@+id/btnElAdd"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:textSize="15sp"
+                android:text="+ Элемент" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- ===== НИЖНЯЯ НАВИГАЦИЯ ===== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="?android:attr/colorBackground"
+        android:elevation="8dp">
+
+        <Button
+            android:id="@+id/navCalc"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:text="🧮 Расчёт" />
+
+        <Button
+            android:id="@+id/navSolver"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:text="🎯 Подбор" />
+
+        <Button
+            android:id="@+id/navFerts"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:text="🧪 База" />
+
+        <Button
+            android:id="@+id/navMore"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:text="☰ Ещё" />
+    </LinearLayout>
+</LinearLayout>

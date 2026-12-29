@@ -1,0 +1,129 @@
+Вот полный список калькуляторов питательных растворов и NPK-удобрений из ваших источников с прямыми ссылками, сгруппированный по категориям. Это поможет изучить их архитектуру, алгоритмы и интерфейсные решения при разработке собственного приложения.
+
+---
+
+### 1. Открытый исходный код (GitHub-репозитории)
+*Эти проекты содержат исходный код математических моделей, DSL-языков, базы данных солей и веб/мобильные интерфейсы.*
+
+* **WEGA HPG (Hydroponic Profile Generator)** — мощный инструмент для расчёта ионного баланса (NPKCaMgSCl), составления концентратов А/Б и коррекции раствора.
+  * **Репозиторий:** [github.com/WEGA-project/wega-hpg](https://github.com/WEGA-project/wega-hpg)
+  * **Онлайн веб-версия:** [wega-project.github.io/wega-hpg/hpg.html](https://wega-project.github.io/wega-hpg/hpg.html)
+  * **Портал рецептов:** [wega-project.github.io/wega-hpg/portal/](https://wega-project.github.io/wega-hpg/portal/)
+* **hydrosolver (от Dmytro Strelnikov)** — библиотека на Python и предметно-ориентированный язык (DSL) для математической оптимизации смеси солей под целевой элементный профиль.
+  * **Репозиторий:** [github.com/dstrelnikov/hydrosolver](https://github.com/dstrelnikov/hydrosolver)
+  * **Документация:** [hydrosolver.readthedocs.io](https://hydrosolver.readthedocs.io/)
+* **Horticalc (от onethree7)** — локальный open-source калькулятор и solver питательных растворов с обратным расчетом доз из имеющихся удобрений.
+  * **Репозиторий:** [github.com/onethree7/Horticalc](https://github.com/onethree7/Horticalc)
+* **AgroCalculator (от mamunag8)** — кроссплатформенное кросс-приложение (React Native/Expo) с 12-ионным стехиометрическим решателем баков A/B, модулями расчета подкисления, буферизации кокоса и VPD.
+  * **Репозиторий:** [github.com/mamunag8/AgroCalculator](https://github.com/mamunag8/AgroCalculator)
+* **hydro-calc (от westonwestenborg)** — лаконичный веб-калькулятор на React, TypeScript, Vite и Zustand.
+  * **Репозиторий:** [github.com/westonwestenborg/hydro-calc](https://github.com/westonwestenborg/hydro-calc)
+  * **Демо-версия:** [westonwestenborg.github.io/hydro-calc/](https://westonwestenborg.github.io/hydro-calc/)
+* **simpel-hidroponik / Hydroponic Home Gardener (от bO-05)** — веб-приложение на TypeScript и Vite для выбора растений, расчета питательных веществ и ведения трекера роста.
+  * **Репозиторий:** [github.com/bO-05/simpel-hidroponik](https://github.com/bO-05/simpel-hidroponik)
+  * **Демо-версия:** [simpel-hidroponik.vercel.app](https://simpel-hidroponik.vercel.app/)
+* **NPK Building Blocks Calculator (от max-poltor)** — веб-калькулятор на R (Shiny), рассчитывающий смеси из двух двухкомпонентных NPK-составляющих.
+  * **Репозиторий:** [github.com/max-poltor/NPK_building_blocks_calculator](https://github.com/max-poltor/NPK_building_blocks_calculator)
+  * **Демо-версия:** [mpoltoradnev.shinyapps.io/calculator_v19032020/](https://mpoltoradnev.shinyapps.io/calculator_v19032020/)
+* **fert-calc (от vstakhov)** — CLI-утилита и интерфейс Slint на Rust для DIY-расчета аквариумных и сельскохозяйственных солей.
+  * **Репозиторий:** [github.com/vstakhov/fert-calc](https://github.com/vstakhov/fert-calc)
+* **Hydroponic-Nutrient-Calculator (от TheShak64)** — калькулятор маточных растворов из чистых солей со встроенными шаблонами в Excel.
+  * **Репозиторий:** [github.com/TheShak64/Hydroponic-Nutrient-Calculator](https://github.com/TheShak64/Hydroponic-Nutrient-Calculator)
+* **greenfield-smart-farming (от abdurrahmancce)** — full-stack приложение на Flask и PostgreSQL с модулем расчета удобрений.
+  * **Репозиторий:** [github.com/abdurrahmancce/greenfield-smart-farming](https://github.com/abdurrahmancce/greenfield-smart-farming)
+  * **Демо-версия:** [greenfield-smart-farming-1.onrender.com/](https://greenfield-smart-farming-1.onrender.com/)
+
+---
+
+### 2. Онлайн-сервисы и веб-калькуляторы
+
+* **ponics.online (Ponics Solver & OHPG)** — сервисы для расчёта питательных растворов, автоматического распределения по бакам A/B/C и ведения журналов.
+  * **Главная:** [ponics.online](https://ponics.online/)
+  * **Модуль Solver:** [ponics.online/calc/solver/](https://ponics.online/calc/solver/)
+* **AGEYE Hydroponic Nutrient Calculator** — онлайн-калькулятор с подбором рецептур под 10 культур и вычитанием минералов исходной воды.
+  * **Сайт сервиса:** [ageyetech.com/resources](https://ageyetech.com/resources)
+* **Fertilizer Calculator — N-P-K Mix Ratios (Plant Calculator)** — инструмент решения систем линейных уравнений для однокомпонентных и многокомпонентных сухих и жидких смесей.
+  * **Страница инструмента:** [plant-calculator.com/fertilizer-calculator](https://plant-calculator.com/fertilizer-calculator)
+* **NPK Fertilizer Calculator** — калькулятор расчёта пакетов и оптимизации стоимости смешивания Urea, DAP и MOP.
+  * **Сайт сервиса:** [fertilizernpkcalculator.com](https://www.fertilizernpkcalculator.com/)
+* **Yielix NPK Fertilizer Calculator** — последовательное распределение удобрений с защитой от передозировки и планированием дробного внесения.
+  * **Калькуляторы платформы:** [yielix.com/calculators](https://yielix.com/calculators)
+* **GardenCalcs Fertilizer Calculator** — перевод NPK-формул из процентов в граммы и килограммы под площадь грядок.
+  * **Инструмент:** [gardencalcs.com/tools/fertilizer-calculator](https://gardencalcs.com/tools/fertilizer-calculator)
+* **UGA AESL NPK Fertilizer Calculator** — калькулятор Лаборатории сельскохозяйственных услуг Университета Джорджии для ранжирования вариантов смешивания солей.
+  * **Веб-версия:** [aesl.ces.uga.edu/soil/fertcalc/](https://aesl.ces.uga.edu/soil/fertcalc/)
+* **Nodral NPK Compozition Tool** — генератор рецептур двухкомпонентных тукосмесей.
+  * **Страница инструмента:** [nodral.com/npk-compozition-tool/](https://nodral.com/npk-compozition-tool/)
+* **LawnCalcPro NPK Fertilizer Calculator** — расчёт объёма удобрений по целевой норме азота.
+  * **Страница инструмента:** [lawncalcpro.com/tool/npk-fertilizer-calculator/](https://lawncalcpro.com/tool/npk-fertilizer-calculator/)
+* **Rootless Farm** — сервис с ИИ-диагностикой болезней растений и встроенными калькуляторами pH, EC/PPM и температуры корней.
+  * **Инструменты сервиса:** [rootlessfarm.com/ru/instrumenty](https://rootlessfarm.com/ru/instrumenty)
+
+---
+
+### 3. Мобильные приложения (Google Play)
+
+* **HydroCalc (от k4y apps)** — расчёт точного объема в миллилитрах под целевой EC/PPM для любых линеек удобрений (General Hydroponics, Masterblend, Athena, Canna и др.).
+  * **Google Play:** [[suspicious link removed]](https://[suspicious link removed])
+* **Smart Farm: Hydroponics & Soil (от JoTech Apps)** — ассистент с расчётом солей, сканированием этикеток через камеру и диагностикой.
+  * **Google Play:** [[suspicious link removed]](https://[suspicious link removed])
+* **Agro Fertilizer Calculator (от FarmKaset)** — полностью офлайн-приложение для быстрых расчетов NPK-смесей.
+  * **Google Play:** [[suspicious link removed]](https://[suspicious link removed])
+
+---
+
+### 4. Веб-платформы и исследования
+
+* **Hidrosolun и Hidrosical** — веб-системы расчёта питательных растворов для NFT-гидропоники с генерацией PDF-отчётов.
+  * **Платформа:** [siscopgeo.com.br](http://www.siscopgeo.com.br)
+* **Farmlyt AI** — платформа управления питанием растений на базе искусственного интеллекта.
+  * **Сайт:** [farmlytai.in](https://www.farmlytai.in/)
+
+---
+
+🛠️ Если вам нужна помощь с выбором математического алгоритма для вашего приложения (например, с составлением системы линейных уравнений или симплекс-метода для минимизации стоимости солей), дайте знать!
+
+В источниках описан широкий спектр **калькуляторов питательных растворов и NPK-удобрений** для гидропоники и точного земледелия. Их можно разделить на несколько основных категорий: программы для ПК, онлайн-сервисы, мобильные приложения и специализированный инструментарий для разработчиков.
+
+---
+
+### 1. Программы для персонального компьютера (ПК)
+
+* **Hydroodo** — популярная ПК-программа, работающая по алгоритму подбора удобрений под заданный профиль элементов. Позволяет зафиксировать целевой уровень микро- и макроэлементов, подбирает пропорции из базы солей и предлагает несколько вариантов смешивания с указанием процента соответствия.
+* **HydroBuddy** — известная программа с открытым исходным кодом (open-source). Отличается глубокой настройкой параметров (от точности показаний до единиц измерения) и расчетом дозировок по целевым ppm для любых объемов раствора.
+* **NPK CaMg** — стационарный калькулятор, близкий по алгоритму к Hydroodo, который позволяет регулировать концентрацию раствора и наглядно отображает дефицит или профицит каждого элемента.
+* **ФИТО Агроном** — программа, ориентированная на расчет маточных растворов из простых солей для промышленных теплиц. Включает возможность вычитания минерального состава исходной воды из целевого профиля.
+* **Nutrient Solution Calculator (NSC)** — калькулятор с автоматическим балансировщиком удобрений по заданному приоритету элементов и цветовой индикацией отклонений.
+* **Horticalc** — локальное open-source приложение на Python для расчета растворов, учёта показателей воды, разбавления осмоса и составления концентратов для A/B баков.
+
+---
+
+### 2. Онлайн-сервисы и веб-калькуляторы
+
+* **ponics.online (Ponics Solver / OHPG)** — облачная платформа с автоматическим расчетом солей под заданные ppm, распределением по бакам А/Б/В, коррекцией раствора по результатам замеров и базой готовых рецептов.
+* **AGEYE Hydroponic Nutrient Calculator** — веб-инструмент для составления A/B рецептур под 10 различных культур с учетом типа используемой воды (обратный осмос, мягкая, жесткая или водопроводная).
+* **WEGA HPG (Hydroponic Profile Generator)** — веб- и кроссплатформенный инструмент для расчёта ионного баланса (NPKCaMgSCl), проектирования растворов и работы с порталом готовых профилей.
+* **Hidrosolun и Hidrosical** — веб-системы, разработанные для онлайн-расчета питательных растворов листовых и плодовых культур в проточных гидропонных системах NFT.
+* **Ponics.ru** — онлайн-калькулятор, рассчитывающий необходимое количество отдельных элементов и солей в граммах под заданный идеальный профиль.
+* **Гидропоника на практике** — простой веб-калькулятор, позволяющий подбирать дозировки солей и сравнивать полученный результат с эталонным балансом.
+
+---
+
+### 3. Мобильные приложения (Android / iOS)
+
+* **HydroCalc (Hydroponic Nutrient Calculator от k4y apps)** — мобильное приложение под любые бренды удобрений (General Hydroponics, Masterblend, Fox Farm, Canna, Athena и др.), рассчитывающее exact-мл на объем бака под целевой EC/PPM.
+* **Smart Farm: Hydroponics & Soil** — многофункциональный ассистент с NPK-калькулятором, функцией считывания составных этикеток солей с камеры, фотодиагностикой болезней и ведением графиков EC/pH.
+* **Grow Droid (Android)** — приложение-журнал с встроенным калькулятором NPK, содержащее базу готовых «идеальных» профилей питания.
+* **Agro Fertilizer Calculator** — офлайн-приложение для быстрых расчетов смешивания NPK-формул без необходимости подключения к сети.
+* **Nute Calc (iOS)** — узкоспециализированный калькулятор под iOS для быстрых расчетов схем питания (преимущественно под линейки General Hydroponics).
+* **AgroCalculator (mamunag8)** — мобильный агрономический комплекс, содержащий 12-ионный стехиометрический калькулятор A/B баков, модуль подкисления и расчета буферизации субстрата.
+
+---
+
+### 4. Инструменты и библиотеки для разработчиков
+
+* **hydrosolver** — Python-модуль и предметно-ориентированный язык (DSL), использующий алгоритмы математической оптимизации для подбора минимального веса солей под целевой элементный состав.
+* **fert-calc** — CLI-утилита на Rust для автоматизации расчетов самодельных удобрений и дозировок через командную строку.
+* **TheShak64 Hydroponic-Nutrient-Calculator** — открытый калькулятор и готовые таблицы Excel для самостоятельного расчета маточных растворов из сухих солей.
+
+📊 Если вам интересно сравнить функционал конкретных калькуляторов (например, по работе с баками A/B или по встроенным профилям культур), я могу составить сравнительную таблицу.

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tabActive">#FF2E7D32</color>
+    <color name="tabInactive">#FFB0BEC5</color>
+    <color name="norm">#FFC8F0C0</color>
+    <color name="deficit">#FFFFF3B0</color>
+    <color name="excess">#FFF5B0B0</color>
+    <color name="info">#FFC0D8F0</color>
+    <color name="selected">#FFFFE082</color>
+</resources>
